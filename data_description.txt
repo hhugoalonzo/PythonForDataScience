@@ -1,0 +1,82 @@
+Variable|Tipo|Descripción
+Id|int64|Identificador único de la propiedad
+MSSubClass|int64|Tipo de vivienda según la clase de construcción
+MSZoning|object|Clasificación de zonificación general
+LotFrontage|float64|Longitud de calle conectada a la propiedad (pies)
+LotArea|int64|Área del lote (pies cuadrados)
+Street|object|Tipo de acceso a la calle
+Alley|object|Tipo de callejón de acceso a la propiedad
+LotShape|object|Forma general del lote
+LandContour|object|Planicidad del terreno
+Utilities|object|Servicios públicos disponibles
+LotConfig|object|Configuración del lote
+LandSlope|object|Pendiente de la propiedad
+Neighborhood|object|Vecindario dentro de Ames
+Condition1|object|Proximidad a calle principal o ferrocarril
+Condition2|object|Proximidad adicional a calle principal o ferrocarril
+BldgType|object|Tipo de vivienda
+HouseStyle|object|Estilo de la vivienda
+OverallQual|int64|Calidad general de los materiales y acabado (1-10)
+OverallCond|int64|Condición general de la vivienda (1-10)
+YearBuilt|int64|Año de construcción
+YearRemodAdd|int64|Año de remodelación
+RoofStyle|object|Tipo de techo
+RoofMatl|object|Material del techo
+Exterior1st|object|Revestimiento exterior
+Exterior2nd|object|Revestimiento exterior secundario
+MasVnrType|object|Tipo de revestimiento de mampostería
+MasVnrArea|float64|Área del revestimiento de mampostería (pies cuadrados)
+ExterQual|object|Calidad del exterior
+ExterCond|object|Condición del exterior
+Foundation|object|Tipo de cimentación
+BsmtQual|object|Altura del sótano
+BsmtCond|object|Condición del sótano
+BsmtExposure|object|Exposición al exterior del sótano
+BsmtFinType1|object|Tipo de acabado del sótano 1
+BsmtFinSF1|int64|Área terminada del sótano tipo 1 (pies cuadrados)
+BsmtFinType2|object|Tipo de acabado del sótano 2
+BsmtFinSF2|int64|Área terminada del sótano tipo 2 (pies cuadrados)
+BsmtUnfSF|int64|Área no terminada del sótano (pies cuadrados)
+TotalBsmtSF|int64|Área total del sótano (pies cuadrados)
+Heating|object|Tipo de calefacción
+HeatingQC|object|Calidad de la calefacción
+CentralAir|object|Aire acondicionado central (Y/N)
+Electrical|object|Sistema eléctrico
+1stFlrSF|int64|Área del primer piso (pies cuadrados)
+2ndFlrSF|int64|Área del segundo piso (pies cuadrados)
+LowQualFinSF|int64|Área de baja calidad terminada (pies cuadrados)
+GrLivArea|int64|Área habitable sobre nivel del suelo (pies cuadrados)
+BsmtFullBath|int64|Baños completos en sótano
+BsmtHalfBath|int64|Medios baños en sótano
+FullBath|int64|Baños completos sobre nivel del suelo
+HalfBath|int64|Medios baños sobre nivel del suelo
+BedroomAbvGr|int64|Número de dormitorios sobre nivel del suelo
+KitchenAbvGr|int64|Número de cocinas sobre nivel del suelo
+KitchenQual|object|Calidad de la cocina
+TotRmsAbvGrd|int64|Número total de habitaciones sobre nivel del suelo
+Functional|object|Funcionalidad general de la vivienda
+Fireplaces|int64|Número de chimeneas
+FireplaceQu|object|Calidad de la chimenea
+GarageType|object|Ubicación del garaje
+GarageYrBlt|float64|Año de construcción del garaje
+GarageFinish|object|Acabado interior del garaje
+GarageCars|int64|Capacidad de autos en garaje
+GarageArea|int64|Área del garaje (pies cuadrados)
+GarageQual|object|Calidad del garaje
+GarageCond|object|Condición del garaje
+PavedDrive|object|Entrada pavimentada
+WoodDeckSF|int64|Área de terraza de madera (pies cuadrados)
+OpenPorchSF|int64|Área de porche abierto (pies cuadrados)
+EnclosedPorch|int64|Área de porche cerrado (pies cuadrados)
+3SsnPorch|int64|Área de porche de 3 estaciones (pies cuadrados)
+ScreenPorch|int64|Área de porche con mosquitero (pies cuadrados)
+PoolArea|int64|Área de la piscina (pies cuadrados)
+PoolQC|object|Calidad de la piscina
+Fence|object|Calidad de la cerca
+MiscFeature|object|Características misceláneas
+MiscVal|int64|Valor de características misceláneas
+MoSold|int64|Mes de la venta
+YrSold|int64|Año de la venta
+SaleType|object|Tipo de venta
+SaleCondition|object|Condición de la venta
+SalePrice|int64|Precio de venta de la propiedad (USD)
