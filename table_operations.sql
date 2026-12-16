@@ -32,3 +32,32 @@ CREATE TABLE Employees (
 	);
 **/
 --DROP TABLE IF EXISTS Employees; --
+
+Select ProductID, Sum(LineTotal) AS TotalSales
+from Sales.SalesOrderDetail
+Group By ProductID;
+
+SELECT s.CustomerID, p.FirstName, p.LastName, SUM(TotalDue) AS TOTAL 
+FROM [Sales].[SalesOrderHeader] s
+INNER JOIN Sales.Customer c ON s.CustomerID = c.CustomerID
+INNER JOIN Person.Person p ON c.PersonID = p.BusinessEntityID 
+WHERE s.OnlineOrderFlag = 1 
+GROUP BY s.CustomerID, p.FirstName, p.LastName
+HAVING SUM(TotalDue) >= 10000.00
+ORDER BY 4 DESC;
+
+SELECT s.CustomerID, p.FirstName, p.LastName, s.TotalDue,
+	SUM(TotalDue) OVER(PARTITION BY s.CustomerID, p.FirstName, p.LastName) AS TOTAL 
+FROM [Sales].[SalesOrderHeader] s
+	INNER JOIN Sales.Customer c ON s.CustomerID = c.CustomerID
+	INNER JOIN Person.Person p ON c.PersonID = p.BusinessEntityID 
+GROUP BY s.CustomerID, p.FirstName, p.LastName, s.TotalDue
+ORDER BY 5 DESC;
+
+SELECT p.FirstName, p.LastName, sp.CommissionPct,
+	ROW_NUMBER() OVER(ORDER BY sp.CommissionPct DESC) as NumRowNumber,
+	RANK() OVER(ORDER BY sp.CommissionPct DESC) as NumRank,
+	DENSE_RANK() OVER(ORDER BY sp.CommissionPct DESC) as NumDenseRank
+FROM Sales.SalesPerson sp
+	INNER JOIN Person.Person p ON sp.BusinessEntityID = p.BusinessEntityID 
+ORDER BY sp.CommissionPct DESC
