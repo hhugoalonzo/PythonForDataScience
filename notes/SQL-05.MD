@@ -1,3 +1,38 @@
+# Table of Contents
+
+- [Table of Contents](#table-of-contents)
+- [Agrupaciones y particionamiento de datos](#agrupaciones-y-particionamiento-de-datos)
+    - [`GROUP BY`](#group-by)
+    - [Sintaxis de `GROUP BY`](#sintaxis-de-group-by)
+    - [Ejemplo Práctico](#ejemplo-práctico)
+      - [Escenario 1: Agrupar y Sumar](#escenario-1-agrupar-y-sumar)
+      - [Escenario 2: Agrupar y Contar](#escenario-2-agrupar-y-contar)
+    - [💡 Concepto Clave Adicional: `WHERE` vs `HAVING`](#-concepto-clave-adicional-where-vs-having)
+    - [¿Qué es `HAVING`?](#qué-es-having)
+    - [Diferencia clave: `WHERE` vs `HAVING`](#diferencia-clave-where-vs-having)
+    - [Sintaxis de `HAVING`](#sintaxis-de-having)
+    - [Ejemplo Práctico](#ejemplo-práctico-1)
+      - [Escenario 1: `HAVING` básico](#escenario-1-having-básico)
+      - [Escenario 2: Combinando `WHERE` + `GROUP BY` + `HAVING`](#escenario-2-combinando-where--group-by--having)
+    - [💡 Error común a evitar](#-error-común-a-evitar)
+    - [¿Qué es `OVER()`?](#qué-es-over)
+    - [Sintaxis de `OVER()`](#sintaxis-de-over)
+    - [Funciones comunes que usan `OVER()`](#funciones-comunes-que-usan-over)
+    - [Ejemplo Práctico](#ejemplo-práctico-2)
+      - [Escenario 1: Numerar filas con `ROW_NUMBER()`](#escenario-1-numerar-filas-con-row_number)
+      - [Escenario 2: `PARTITION BY` + `ORDER BY`](#escenario-2-partition-by--order-by)
+      - [Escenario 3: Total acumulado (Running Total)](#escenario-3-total-acumulado-running-total)
+    - [💡 Diferencia clave: `GROUP BY` vs `OVER()`](#-diferencia-clave-group-by-vs-over)
+    - [Ejemplo combinando todo](#ejemplo-combinando-todo)
+    - [¿Qué son `RANK()` y `DENSE_RANK()`?](#qué-son-rank-y-dense_rank)
+    - [Sintaxis](#sintaxis)
+    - [Ejemplo Práctico](#ejemplo-práctico-3)
+      - [Comparación directa: `RANK()` vs `DENSE_RANK()`](#comparación-directa-rank-vs-dense_rank)
+    - [¿Cuándo usar cada una?](#cuándo-usar-cada-una)
+    - [Ejemplo con `PARTITION BY`](#ejemplo-con-partition-by)
+    - [Resumen visual de las 3 funciones de ranking](#resumen-visual-de-las-3-funciones-de-ranking)
+
+
 # Agrupaciones y particionamiento de datos 
 
 ### `GROUP BY`

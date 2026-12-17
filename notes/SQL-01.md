@@ -1,5 +1,11 @@
 # Introduccion a SQL
 
+- [Introduccion a SQL](#introduccion-a-sql)
+- [**CRUD Basico**](#crud-basico)
+    - [Ejemplos prácticos](#ejemplos-prácticos)
+  - [Ejemplos prácticos](#ejemplos-prácticos-1)
+
+
 Para crear una tabla dentro de una base de datos el comando es el siguiente: 
 
 ``` SQL

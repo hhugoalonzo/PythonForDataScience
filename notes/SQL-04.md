@@ -1,4 +1,11 @@
 # Uniones de tablas 
+- [Uniones de tablas](#uniones-de-tablas)
+    - [1. ¿Qué es `UNION`?](#1-qué-es-union)
+      - [Ejemplo de `UNION`](#ejemplo-de-union)
+    - [2. ¿Qué es `UNION ALL`?](#2-qué-es-union-all)
+      - [Ejemplo de `UNION ALL`](#ejemplo-de-union-all)
+    - [Resumen: ¿Cuándo usar cada uno?](#resumen-cuándo-usar-cada-uno)
+
 
 Ambos operadores se utilizan en SQL para combinar los resultados de dos o más consultas `SELECT`, pero tienen una diferencia fundamental en cómo manejan los datos duplicados y en su rendimiento.
 

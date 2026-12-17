@@ -1,6 +1,9 @@
 # Operaciones sobre una tabla 
 
-#Join 
+- [Operaciones sobre una tabla](#operaciones-sobre-una-tabla)
+- [Join](#join)
+    - [Ejemplos prácticos](#ejemplos-prácticos)
+
 
 # Join
 
